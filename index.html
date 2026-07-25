@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Daily Planner</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="overlay"></div>
+
+    <main class="planner">
+
+        <header>
+
+            <h1>Daily Planner</h1>
+
+            <p>Small steps. Every day.</p>
+
+        </header>
+
+        <section class="input-section">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="What would you like to do today?"
+            >
+
+            <button id="addBtn">
+                Add Task
+            </button>
+
+        </section>
+
+        <section class="filter-section">
+
+            <button class="filter-btn active">
+                All
+            </button>
+
+            <button class="filter-btn">
+                Active
+            </button>
+
+            <button class="filter-btn">
+                Completed
+            </button>
+
+        </section>
+        <div class="progress-container">
+
+    <div id="progressText">
+
+        0 / 0 Completed
+
+    </div>
+
+    <div class="progress-bar">
+
+        <div id="progressFill"></div>
+
+    </div>
+
+</div>
+
+        <ul id="taskList">
+
+        </ul>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
